@@ -1,0 +1,45 @@
+# SEO skills for Google and Yandex
+
+[MIT](LICENSE)
+
+Pick one question and open the example. Each skill gives you a finding, the evidence behind it and a way to check a fix. Start with a mockup, a few URLs or a redacted export.
+
+## Technical audits
+
+| Question | Worked example | Release |
+|---|---|---|
+| Can shoppers reach the sale from Home if the sale pages only link to each other? | [seo-internal-links](https://github.com/bogzak/seo-internal-links/blob/v1.0.0-rc.5/examples/english.md) | [v1.0.0-rc.5](https://github.com/bogzak/seo-internal-links/releases/tag/v1.0.0-rc.5) |
+| Why does the public guide still return noindex after launch? | [seo-indexability](https://github.com/bogzak/seo-indexability/blob/v1.0.0-rc.5/examples/english.md) | [v1.0.0-rc.5](https://github.com/bogzak/seo-indexability/releases/tag/v1.0.0-rc.5) |
+| Which mug sizes need their own URLs, and where should the campaign link point? | [seo-canonicalization](https://github.com/bogzak/seo-canonicalization/blob/v1.0.0-rc.3/examples/english.md) | [v1.0.0-rc.3](https://github.com/bogzak/seo-canonicalization/releases/tag/v1.0.0-rc.3) |
+| Which products disappear when we remove both sorting and pagination links? | [seo-faceted-navigation](https://github.com/bogzak/seo-faceted-navigation/blob/v1.0.0-rc.5/examples/english.md) | [v1.0.0-rc.5](https://github.com/bogzak/seo-faceted-navigation/releases/tag/v1.0.0-rc.5) |
+| The redirect ends at HTTP 200. Can readers still download the promised PDF? | [seo-backlinks](https://github.com/bogzak/seo-backlinks/blob/v1.0.0-rc.4/examples/english.md) | [v1.0.0-rc.4](https://github.com/bogzak/seo-backlinks/releases/tag/v1.0.0-rc.4) |
+
+## Pilot topics
+
+| Question | Worked example | Release |
+|---|---|---|
+| Do both old manual links still lead to instructions for the right model? | [seo-site-migration](https://github.com/bogzak/seo-site-migration/blob/v0.1.0-rc.3/examples/english.md) | [v0.1.0-rc.3](https://github.com/bogzak/seo-site-migration/releases/tag/v0.1.0-rc.3) |
+| Can a German reader reach the right language version and pickup location? | [seo-international](https://github.com/bogzak/seo-international/blob/v0.1.0-rc.2/examples/english.md) | [v0.1.0-rc.2](https://github.com/bogzak/seo-international/releases/tag/v0.1.0-rc.2) |
+| What changes when an editor, advertiser and commenter link to the same URL? | [seo-outbound-links](https://github.com/bogzak/seo-outbound-links/blob/v0.1.0-rc.1/examples/english.md) | [v0.1.0-rc.1](https://github.com/bogzak/seo-outbound-links/releases/tag/v0.1.0-rc.1) |
+| Can a visitor see the price before tapping, and when does it appear? | [seo-rendering](https://github.com/bogzak/seo-rendering/blob/v0.1.0-rc.2/examples/english.md) | [v0.1.0-rc.2](https://github.com/bogzak/seo-rendering/releases/tag/v0.1.0-rc.2) |
+| Why does a search result show a different title or image? | [seo-search-appearance](https://github.com/bogzak/seo-search-appearance/blob/v0.1.0-rc.6/examples/english.md) | [v0.1.0-rc.6](https://github.com/bogzak/seo-search-appearance/releases/tag/v0.1.0-rc.6) |
+| Does the product feed open the right variant at the advertised price? | [seo-product-data](https://github.com/bogzak/seo-product-data/blob/v0.1.0-rc.4/examples/english.md) | [v0.1.0-rc.4](https://github.com/bogzak/seo-product-data/releases/tag/v0.1.0-rc.4) |
+| Where do visitors leave the form, and which orders can we confirm? | [seo-user-journeys](https://github.com/bogzak/seo-user-journeys/blob/v0.1.0-rc.10/examples/english.md) | [v0.1.0-rc.10](https://github.com/bogzak/seo-user-journeys/releases/tag/v0.1.0-rc.10) |
+| Which landing pages lost search clicks after the release? | [seo-traffic-analysis](https://github.com/bogzak/seo-traffic-analysis/blob/v0.1.0-rc.14/examples/english.md) | [v0.1.0-rc.14](https://github.com/bogzak/seo-traffic-analysis/releases/tag/v0.1.0-rc.14) |
+
+## Try an audit
+
+> A sale page and its products link to each other. Check the paths from Home, try adding one link to the sale and show what a developer should retest.
+
+For Codex or Claude Code, run this from your project and open a new session. Replace the repository name to pick another topic.
+
+```sh
+npx skills add bogzak/seo-internal-links --project --agent codex --agent claude-code
+```
+
+For a specific version, open its release. The ZIP includes examples and any Python tools. For a chat, attach the Markdown edition. Verify downloads against `SHA256SUMS`. Keep private URLs, customer records and credentials out of shared reports.
+
+## Writing and high-stakes decisions
+
+- [SEO Text Factors](https://github.com/bogzak/seo-text-factors) connects a search query to concrete edits.
+- [YMYL Site Audit](https://github.com/bogzak/ymyl-site-audit) checks what a visitor needs before a decision affecting health, finances or safety.
