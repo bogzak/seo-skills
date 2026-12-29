@@ -19,7 +19,7 @@ Pick one question and open the example. Each skill gives you a finding, the evid
 | Question | Worked example | Release |
 |---|---|---|
 | Do both old manual links still lead to instructions for the right model? | [seo-site-migration](https://github.com/bogzak/seo-site-migration/blob/v0.1.0-rc.4/examples/english.md) | [v0.1.0-rc.4](https://github.com/bogzak/seo-site-migration/releases/tag/v0.1.0-rc.4) |
-| Can a German reader reach the right language version and pickup location? | [seo-international](https://github.com/bogzak/seo-international/blob/v0.1.0-rc.3/examples/english.md) | [v0.1.0-rc.3](https://github.com/bogzak/seo-international/releases/tag/v0.1.0-rc.3) |
+| Can a German reader reach the right language version and pickup location? | [seo-international](https://github.com/bogzak/seo-international/blob/v0.1.0-rc.4/examples/english.md) | [v0.1.0-rc.4](https://github.com/bogzak/seo-international/releases/tag/v0.1.0-rc.4) |
 | What changes when an editor, advertiser and commenter link to the same URL? | [seo-outbound-links](https://github.com/bogzak/seo-outbound-links/blob/v0.1.0-rc.2/examples/english.md) | [v0.1.0-rc.2](https://github.com/bogzak/seo-outbound-links/releases/tag/v0.1.0-rc.2) |
 | Can a visitor see the price before tapping, and when does it appear? | [seo-rendering](https://github.com/bogzak/seo-rendering/blob/v0.1.0-rc.5/examples/english.md) | [v0.1.0-rc.5](https://github.com/bogzak/seo-rendering/releases/tag/v0.1.0-rc.5) |
 | Why does a search result show a different title or image? | [seo-search-appearance](https://github.com/bogzak/seo-search-appearance/blob/v0.1.0-rc.7/examples/english.md) | [v0.1.0-rc.7](https://github.com/bogzak/seo-search-appearance/releases/tag/v0.1.0-rc.7) |
