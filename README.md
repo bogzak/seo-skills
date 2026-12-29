@@ -41,6 +41,10 @@ For a specific version, open its GitHub release above. Verify the ZIP or Markdow
 
 **Updating a manual installation?** Extract the ZIP into an empty folder. Save your changes outside the skills directory and move the previous copy out before installing the new one. Unpacking over an older version can leave files that have since been removed.
 
+## Use a saved crawl
+
+Follow the [two-page OpenLinx example](https://github.com/openlinx/openlinx/blob/main/docs/quickstart.md) to create a local SQLite file. Then use the [internal links guide](https://github.com/bogzak/seo-internal-links/blob/main/references/openlinx.md) to find which page linked to a URL and what the link said. You can inspect the saved data after stopping the local server.
+
 ## Writing and high-stakes decisions
 
 - [SEO Text Factors](https://github.com/bogzak/seo-text-factors) connects a search query to concrete edits.
