@@ -8,7 +8,7 @@ Pick one question and open the example. Each skill gives you a finding, the evid
 
 | Question | Worked example | Release |
 |---|---|---|
-| Can shoppers reach the sale from Home if the sale pages only link to each other? | [seo-internal-links](https://github.com/bogzak/seo-internal-links/blob/v1.0.0-rc.9/examples/english.md) | [v1.0.0-rc.9](https://github.com/bogzak/seo-internal-links/releases/tag/v1.0.0-rc.9) |
+| Can shoppers reach the sale from Home if the sale pages only link to each other? | [seo-internal-links](https://github.com/bogzak/seo-internal-links/blob/v1.0.0-rc.10/examples/english.md) | [v1.0.0-rc.10](https://github.com/bogzak/seo-internal-links/releases/tag/v1.0.0-rc.10) |
 | Why does the public guide still return noindex after launch? | [seo-indexability](https://github.com/bogzak/seo-indexability/blob/v1.0.0-rc.9/examples/english.md) | [v1.0.0-rc.9](https://github.com/bogzak/seo-indexability/releases/tag/v1.0.0-rc.9) |
 | Which mug sizes need their own URLs, and where should the campaign link point? | [seo-canonicalization](https://github.com/bogzak/seo-canonicalization/blob/v1.0.0-rc.5/examples/english.md) | [v1.0.0-rc.5](https://github.com/bogzak/seo-canonicalization/releases/tag/v1.0.0-rc.5) |
 | Which products disappear when we remove both sorting and pagination links? | [seo-faceted-navigation](https://github.com/bogzak/seo-faceted-navigation/blob/v1.0.0-rc.7/examples/english.md) | [v1.0.0-rc.7](https://github.com/bogzak/seo-faceted-navigation/releases/tag/v1.0.0-rc.7) |
